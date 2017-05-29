@@ -1,6 +1,6 @@
 Welcome to the MulitiMediaAssets wiki!
 
-BlueMix Garage
+IBM BlueMix TEC Garage Method
 
 Ability to Add EmojiScaleWatsonBot to Watson Workspace #FutureOfWork
 
